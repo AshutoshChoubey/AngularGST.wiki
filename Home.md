@@ -1,5 +1,5 @@
 * Welcome to the AngularGST wiki!
-* **# Setup **
+*  Setup 
 * First install Npm
 *  npm -v
 * 6.5.0-next.0
@@ -20,8 +20,8 @@
 * rename exaple.env to .env And setup database now cool 
 run php artisan serve 
 * go to to the angular app in my-app folder
-run npm install
-run npm build --prod
-npm run electron
+* run npm install
+* run npm build --prod
+* npm run electron
 
 thanks
